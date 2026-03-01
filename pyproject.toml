@@ -1,0 +1,17 @@
+[project]
+name = "neuroflow-backend"
+version = "0.1.0"
+description = "Backend for Neuroflow IDE"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "flask==3.0.0",
+    "flask-cors==4.0.0",
+    "numpy>=1.26.0",
+    "python-dotenv==1.0.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pyinstaller>=6.4.0",
+]
